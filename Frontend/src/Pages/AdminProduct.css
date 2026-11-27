@@ -1,0 +1,386 @@
+/* =========================================
+   QUICKMART - ADMIN PRODUCT PAGE
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+.admin-product-page {
+  min-height: 100vh;
+  width: 100%;
+  background: #f5f7fb;
+  padding: 50px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =========================================
+   PAGE TITLE
+========================================= */
+
+.admin-product-page h2 {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto 30px;
+
+  text-align: center;
+
+  font-size: 30px;
+  font-weight: 700;
+
+  color: #1f2937;
+}
+
+/* =========================================
+   FORM CARD
+========================================= */
+
+.admin-product-page form {
+  width: 100%;
+  max-width: 700px;
+
+  margin: 0 auto;
+
+  padding: 35px;
+
+  background: #ffffff;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.admin-product-page input[type="text"],
+.admin-product-page input[type="number"],
+.admin-product-page textarea {
+  width: 100%;
+
+  padding: 14px 15px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #111827;
+
+  font-size: 15px;
+
+  outline: none;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+/* Placeholder */
+
+.admin-product-page input::placeholder,
+.admin-product-page textarea::placeholder {
+  color: #9ca3af;
+}
+
+/* Focus */
+
+.admin-product-page input[type="text"]:focus,
+.admin-product-page input[type="number"]:focus,
+.admin-product-page textarea:focus {
+  border-color: #2563eb;
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.admin-product-page textarea {
+  min-height: 130px;
+
+  resize: vertical;
+
+  line-height: 1.5;
+}
+
+/* =========================================
+   PRODUCT IMAGE LABEL
+========================================= */
+
+.admin-product-page label {
+  display: block;
+
+  margin-top: 2px;
+
+  margin-bottom: -8px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  color: #374151;
+}
+
+/* =========================================
+   FILE INPUT
+========================================= */
+
+.admin-product-page input[type="file"] {
+  width: 100%;
+
+  padding: 12px;
+
+  border: 1px dashed #9ca3af;
+
+  border-radius: 8px;
+
+  background: #f9fafb;
+
+  color: #4b5563;
+
+  font-size: 14px;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.admin-product-page input[type="file"]:hover {
+  border-color: #2563eb;
+
+  background: #f8faff;
+}
+
+/* File button */
+
+.admin-product-page input[type="file"]::file-selector-button {
+  margin-right: 12px;
+
+  padding: 9px 15px;
+
+  border: none;
+
+  border-radius: 6px;
+
+  background: #2563eb;
+
+  color: #ffffff;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.admin-product-page input[type="file"]::file-selector-button:hover {
+  background: #1d4ed8;
+}
+
+/* =========================================
+   IMAGE PREVIEW
+========================================= */
+
+.admin-product-page img {
+  width: 180px;
+
+  height: 180px;
+
+  object-fit: cover;
+
+  display: block;
+
+  margin-top: 5px;
+
+  border-radius: 12px;
+
+  border: 2px solid #e5e7eb;
+
+  box-shadow:
+    0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Category Dropdown */
+
+.admin-product-page select {
+  width: 100%;
+  padding: 14px 15px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+
+  background: #ffffff;
+  color: #374151;
+
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+
+  outline: none;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.admin-product-page select:focus {
+  border-color: #2563eb;
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.admin-product-page select:hover {
+  border-color: #2563eb;
+}
+
+/* =========================================
+   ADD PRODUCT BUTTON
+========================================= */
+
+.admin-product-page button[type="submit"] {
+  width: 100%;
+
+  margin-top: 5px;
+
+  padding: 14px 20px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #2563eb;
+
+  color: #ffffff;
+
+  font-size: 16px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.admin-product-page button[type="submit"]:hover {
+  background: #1d4ed8;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 6px 15px rgba(37, 99, 235, 0.25);
+}
+
+/* =========================================
+   DISABLED BUTTON
+========================================= */
+
+.admin-product-page button[type="submit"]:disabled {
+  background: #93c5fd;
+
+  cursor: not-allowed;
+
+  transform: none;
+
+  box-shadow: none;
+}
+
+/* =========================================
+   TOAST
+========================================= */
+
+.Toastify__toast {
+  border-radius: 8px;
+
+  font-family: Arial, Helvetica, sans-serif;
+}
+.admin-product-page form button[type="button"] {
+  background-color: #64748b;
+  color: white;
+  margin-left: 10px;
+  cursor: pointer;
+}
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .admin-product-page {
+    padding: 35px 15px;
+  }
+
+  .admin-product-page h2 {
+    font-size: 26px;
+
+    margin-bottom: 25px;
+  }
+
+  .admin-product-page form {
+    padding: 25px 20px;
+
+    border-radius: 12px;
+  }
+
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+  .admin-product-page {
+    padding: 25px 12px;
+  }
+
+  .admin-product-page h2 {
+    font-size: 23px;
+  }
+
+  .admin-product-page form {
+    padding: 20px 15px;
+
+    gap: 15px;
+  }
+
+  .admin-product-page input[type="text"],
+  .admin-product-page input[type="number"],
+  .admin-product-page textarea {
+    padding: 12px;
+
+    font-size: 14px;
+  }
+
+  .admin-product-page input[type="file"] {
+    font-size: 13px;
+
+    padding: 10px;
+  }
+
+  .admin-product-page img {
+    width: 140px;
+
+    height: 140px;
+  }
+
+  .admin-product-page button[type="submit"] {
+    padding: 13px;
+
+    font-size: 15px;
+  }
+
+}

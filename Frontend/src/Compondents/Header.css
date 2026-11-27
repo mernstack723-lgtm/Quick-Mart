@@ -1,0 +1,257 @@
+/* HEADER */
+.header {
+    width: 100%;
+    min-height: 82px;
+    padding: 12px 28px;
+    background: #131921;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    color: white;
+    font-family: Arial, sans-serif;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.18);
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.logo-icon {
+    font-size: 30px;
+}
+
+.logo-text {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: white;
+}
+
+.logo-text span {
+    color: #ff9900;
+}
+
+/* LOCATION */
+.location {
+    display: flex;
+    flex-direction: column;
+    min-width: 115px;
+}
+
+.location small,
+.header-item small {
+    color: #cccccc;
+    font-size: 11px;
+    margin-bottom: 4px;
+}
+
+.location strong {
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+/* SEARCH */
+.search-box {
+    display: flex;
+    align-items: stretch;
+    flex: 1;
+    max-width: 600px;
+    height: 43px;
+    border-radius: 7px;
+    overflow: hidden;
+    background: white;
+    border: 2px solid transparent;
+}
+
+.search-box:focus-within {
+    border-color: #ff9900;
+    box-shadow: 0 0 5px rgba(255, 153, 0, 0.5);
+}
+
+.search-box select {
+    width: 115px;
+    padding: 0 8px;
+    border: none;
+    outline: none;
+    background: #e6e6e6;
+    color: #333;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 0 13px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    color: #222;
+}
+
+.search-box button {
+    width: 52px;
+    border: none;
+    background: #ff9900;
+    font-size: 19px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.search-box button:hover {
+    background: #f3a847;
+}
+
+/* ACCOUNT AND ORDERS */
+.header-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.header-item strong {
+    font-size: 13px;
+}
+
+.header-item:hover,
+.cart:hover {
+    outline: 1px solid white;
+    outline-offset: 5px;
+    border-radius: 2px;
+}
+
+/* WISHLIST */
+.wishlist-link {
+    display: flex;
+    align-items: center;
+}
+
+/* CART */
+.cart {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.cart-icon {
+    position: relative;
+    font-size: 27px;
+}
+
+.cart-count {
+    position: absolute;
+    top: -9px;
+    right: -8px;
+    background: #ff9900;
+    color: #131921;
+    font-size: 11px;
+    font-weight: bold;
+    min-width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cart strong {
+    font-size: 14px;
+}
+
+/* LOGOUT */
+.logout {
+    padding: 9px 14px;
+    border: 1px solid #ff9900;
+    border-radius: 5px;
+    background: transparent;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.logout:hover {
+    background: #ff9900;
+    color: #131921;
+}
+
+/* TABLET */
+@media (max-width: 1100px) {
+    .header {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .search-box {
+        order: 2;
+        max-width: none;
+        flex-basis: 100%;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .header {
+        padding: 13px;
+        gap: 15px;
+    }
+
+    .logo-text {
+        font-size: 23px;
+    }
+
+    .location {
+        display: none;
+    }
+
+    .search-box {
+        height: 40px;
+    }
+
+    .search-box select {
+        width: 85px;
+        font-size: 11px;
+    }
+
+    .search-box button {
+        width: 42px;
+    }
+
+    .account {
+        display: none;
+    }
+
+    .orders {
+        display: none;
+    }
+
+    .wishlist-link strong {
+        font-size: 12px;
+    }
+
+    .logout {
+        padding: 7px 10px;
+        font-size: 11px;
+    }
+
+    .cart strong {
+        font-size: 12px;
+    }
+}

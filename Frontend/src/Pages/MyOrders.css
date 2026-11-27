@@ -1,0 +1,138 @@
+
+.my-orders {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+  min-height: 70vh;
+}
+
+.my-orders h1 {
+  text-align: center;
+  font-size: 32px;
+  color: #222;
+  margin-bottom: 30px;
+}
+
+.order-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+  transition: 0.3s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.order-card h3:first-child {
+  color: #2563eb;
+  font-size: 17px;
+  overflow-wrap: anywhere;
+}
+
+.order-card p {
+  font-size: 15px;
+  color: #555;
+  margin: 12px 0;
+}
+
+.order-card p strong {
+  display: inline-block;
+  background: #fff3cd;
+  color: #856404;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.order-card h3:not(:first-child) {
+  color: #222;
+  margin-top: 22px;
+  margin-bottom: 12px;
+  font-size: 19px;
+}
+
+.order-card > div {
+  background: #f8fafc;
+  padding: 12px 18px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  border-left: 4px solid #2563eb;
+}
+
+.order-card > div p {
+  margin: 7px 0;
+}
+
+.order-card > h3:last-child {
+  text-align: right;
+  color: #16a34a;
+  font-size: 23px;
+  border-top: 1px solid #eee;
+  padding-top: 18px;
+}
+
+.my-orders > div:not(.order-card) {
+  text-align: center;
+  background: #f8fafc;
+  padding: 40px 20px;
+  border-radius: 12px;
+}
+
+.my-orders > div:not(.order-card) h2 {
+  color: #333;
+}
+
+.my-orders > div:not(.order-card) p {
+  color: #777;
+}
+
+.cancel-order-btn {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.cancel-order-btn:hover {
+  background: #991b1b;
+}
+
+.cancel-order-btn:active {
+  transform: scale(0.97);
+}
+
+@media (max-width: 600px) {
+  .my-orders {
+    padding: 12px;
+    margin: 20px auto;
+  }
+
+  .my-orders h1 {
+    font-size: 26px;
+  }
+
+  .order-card {
+    padding: 17px;
+  }
+
+  .order-card h3:first-child {
+    font-size: 14px;
+  }
+
+  .order-card p {
+    font-size: 14px;
+  }
+}
